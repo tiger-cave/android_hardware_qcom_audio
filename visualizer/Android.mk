@@ -35,6 +35,10 @@ LOCAL_SHARED_LIBRARIES := \
 	liblog \
 	libtinyalsa
 
+LOCAL_HEADER_LIBRARIES := \
+	libhardware_headers \
+	libsystem_headers
+
 LOCAL_MODULE_RELATIVE_PATH := soundfx
 LOCAL_MODULE:= libqcomvisualizer
 LOCAL_VENDOR_MODULE := true

@@ -12,6 +12,8 @@ LOCAL_SHARED_LIBRARIES := \
 	libcutils \
 	libutils \
 	libbinder \
+	libaudioclient \
+	liblog \
 	libmedia
 
 LOCAL_HEADER_LIBRARIES := generated_kernel_headers
